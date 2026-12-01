@@ -1,0 +1,167 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #f3e9dc; 
+  color: #3e2a1a;            
+}
+
+.app {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 24px;
+  background-color: #ffffff;
+  border: 1px solid #d9c3a9;
+  border-radius: 10px;
+}
+
+h1 {
+  margin-top: 0;
+  color: #6b4423;
+  font-size: 26px;
+}
+
+.add-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.add-form label {
+  font-weight: bold;
+  color: #6b4423;
+}
+
+.add-form input {
+  padding: 10px;
+  font-size: 16px;
+  color: #3e2a1a;
+  background-color: #ffffff;
+  border: 2px solid #d9c3a9;
+  border-radius: 6px;
+}
+
+.add-form input:focus {
+  outline: none;
+  border-color: #6b4423;
+  background-color: #fdf9f4;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.add-form button {
+  padding: 10px 16px;
+  font-size: 16px;
+  color: #ffffff;           
+  background-color: #6b4423; 
+  border: none;
+  border-radius: 6px;
+}
+
+.add-form button:hover {
+  background-color: #8a5a31;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+  margin: 16px 0;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 8px 14px;
+  font-size: 15px;
+  color: #6b4423;
+  background-color: #ffffff;
+  border: 2px solid #d9c3a9;
+  border-radius: 20px;
+}
+
+.filter-btn:hover {
+  background-color: #f3e9dc;
+}
+
+.filter-btn.active {
+  color: #ffffff;
+  background-color: #6b4423;
+  border-color: #6b4423;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px;
+  margin-bottom: 8px;
+  background-color: #fdf9f4;
+  border: 1px solid #e8d9c5;
+  border-radius: 6px;
+}
+
+.item .title {
+  flex: 1;
+  word-break: break-word;
+}
+
+.item .title.read {
+  text-decoration: line-through;
+  color: #8a7a6a;
+}
+
+.btn.small {
+  padding: 6px 10px;
+  font-size: 13px;
+  color: #ffffff;
+  background-color: #6b4423;
+  border: none;
+  border-radius: 4px;
+}
+
+.btn.small:hover {
+  background-color: #8a5a31;
+}
+
+.btn.small.danger {
+  background-color: #a0522d;
+}
+
+.btn.small.danger:hover {
+  background-color: #b8623a;
+}
+
+.error {
+  min-height: 20px;
+  margin: 4px 0;
+  color: #a52a2a;
+  font-weight: bold;
+}
+
+.empty {
+  padding: 12px;
+  margin: 8px 0;
+  text-align: center;
+  color: #8a7a6a;
+  background-color: #f3e9dc;
+  border-radius: 6px;
+}
+
+.status {
+  min-height: 20px;
+  margin: 12px 0 0;
+  color: #6b4423;
+}

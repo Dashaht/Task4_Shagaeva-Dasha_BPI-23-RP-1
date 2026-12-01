@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Список для чтения</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Лабораторная работа 4. Список для чтения</h1>
+
+    <!-- Форма добавления новой записи -->
+    <form id="addForm" class="add-form">
+      <label for="titleInput">Название книги или статьи</label>
+      <input id="titleInput" type="text" maxlength="120"
+             placeholder="Например: Изучить DOM" autocomplete="off">
+      <button type="submit">Добавить</button>
+    </form>
+
+    <!-- Сообщение об ошибке ввода -->
+    <p id="error" class="error" role="alert"></p>
+
+    <!-- Кнопки фильтров -->
+    <div class="filters" id="filters">
+      <button type="button" class="filter-btn active" data-filter="all">Все</button>
+      <button type="button" class="filter-btn" data-filter="unread">К прочтению</button>
+      <button type="button" class="filter-btn" data-filter="read">Прочитано</button>
+    </div>
+
+    <!-- Сообщение, если в текущем режиме нет записей -->
+    <p id="emptyMessage" class="empty" hidden>
+      В этом режиме пока нет записей.
+    </p>
+
+    <!-- Сюда JS выводит список записей -->
+    <ul id="list" class="list"></ul>
+
+    <!-- Статус сохранения/предупреждения -->
+    <p id="status" class="status" role="status"></p>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
